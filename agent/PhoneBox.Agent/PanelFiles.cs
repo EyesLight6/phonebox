@@ -24,6 +24,7 @@ internal static class PanelFiles
             ".ttf" => "font/ttf",
             ".woff2" => "font/woff2",
             ".png" => "image/png",
+            ".jpg" => "image/jpeg",
             ".webmanifest" => "application/manifest+json",
             _ => "application/octet-stream",
         };

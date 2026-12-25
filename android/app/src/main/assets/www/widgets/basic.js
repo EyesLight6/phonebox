@@ -1023,6 +1023,7 @@ W.gauge = {
         const p = raw == null ? 0 : (raw / (m.pct ? 100 : m.max(s))) * 100;
         const warn = m.highIsGood ? '' : m.hot ? (raw > m.hot[1] ? 'var(--err)' : raw > m.hot[0] ? 'var(--warn)' : '') : (p >= 95 ? 'var(--err)' : p >= 85 ? 'var(--warn)' : '');
         dial.style.setProperty('--qc', warn || 'var(--q)');
+        dial.style.setProperty('--pct', String(Math.max(0, Math.min(100, Math.round(p))))); // the Smoked glass theme draws the dial as a tube
         // the ring is rebuilt only when it changes: a state frame arrives every second, and most leave it as it was
         const next = ringSvg(p);
         if (next !== ring) {

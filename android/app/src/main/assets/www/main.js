@@ -6006,7 +6006,7 @@ if (lightQuery?.addEventListener) lightQuery.addEventListener('change', systemTh
 function applyTheme() {
   const chosen = cfg.display?.theme;
   const theme = chosen === 'system' ? (systemIsLight() ? 'white' : 'default') : chosen;
-  const name = ['amoled', 'midnight', 'warm', 'graphite', 'white', 'instrument', 'terminal', 'neumorphism', 'depth', 'umber', 'slate', 'paper'].includes(theme) ? theme : 'default';
+  const name = ['amoled', 'midnight', 'warm', 'graphite', 'white', 'instrument', 'terminal', 'neumorphism', 'depth', 'smoke', 'umber', 'slate', 'paper'].includes(theme) ? theme : 'default';
   // Paper is the White theme's light rules with its own colours (style.css, body[data-palette="paper"])
   const paper = name === 'paper';
   for (const el of [document.body, document.documentElement]) {
@@ -6049,7 +6049,7 @@ export function applyDisplay() {
   // user chose a colour of their own (#1260)
   // and the terminal theme its phosphor green
   const stock = !d.accent || d.accent.toLowerCase() === '#2dd4bf';
-  const quietAccent = { umber: '214, 160, 110', slate: '122, 162, 196', paper: '15, 118, 110' }[theme];
+  const quietAccent = { smoke: '229, 50, 60', umber: '214, 160, 110', slate: '122, 162, 196', paper: '15, 118, 110' }[theme];
   const accent = (theme === 'instrument' || theme === 'terminal' || quietAccent) && stock ? null : hexToRgb(d.accent);
   const before = DEFAULT_AMBIENT;
   const beforeTint = artTint;

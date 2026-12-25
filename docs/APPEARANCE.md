@@ -103,6 +103,18 @@ at the default teal the theme uses phosphor green; a chosen accent is kept. With
 animations) nothing blinks and the scanlines are left out. With **e-ink** on (Settings › Display), the scanlines,
 vignette and glow are left out.
 
+## Smoked glass theme
+
+**Settings › Display › Theme › Smoked glass** draws the cards as clear glass over grey smoke with one dark red glow in a
+corner. Readings are white, silver and grey; red is kept for small marks: the page you are on, a key that is on, the GPU,
+the handle of a slider and the Allow button. Gauges are tubes that fill. Type is Figtree (bundled, SIL OFL) unless another
+font is chosen. For the full look set **Page navigation** to an always shown bar on the left.
+
+- The cards use no live backdrop blur: the picture behind them is soft already, so swiping stays cheap on older phones.
+- A wallpaper of your own replaces the smoke, and Appearance choices (surface, fill, radius, shadow) still win.
+- The red does not follow the accent colour or the album art.
+- With **Disable shadows** on, a hairline takes the place of the glass rims.
+
 ## Neumorphism theme
 
 **Settings › Display › Theme › Neumorphism** is soft UI in dark graphite (`#2b2e33`). Cards are the colour of the page

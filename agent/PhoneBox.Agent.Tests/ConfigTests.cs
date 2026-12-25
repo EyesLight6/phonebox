@@ -2096,6 +2096,7 @@ public class DisplayThemeConfigTests
     [InlineData("""{"display":{"theme":"terminal"}}""", "terminal")]
     [InlineData("""{"display":{"theme":"neumorphism"}}""", "neumorphism")]
     [InlineData("""{"display":{"theme":"depth"}}""", "depth")]
+    [InlineData("""{"display":{"theme":"smoke"}}""", "smoke")]
     [InlineData("""{"display":{"theme":"umber"}}""", "umber")]
     [InlineData("""{"display":{"theme":"slate"}}""", "slate")]
     [InlineData("""{"display":{"theme":"paper"}}""", "paper")]
